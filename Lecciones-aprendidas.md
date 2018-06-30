@@ -6,5 +6,5 @@ Bla bla bla
 Un máximo de 20 minutos parece razonable por motivos de tiempo de atención y fatiga.
 
 
-**Sobre Z**:
+**Sobre X**:
 Bla bla bla
